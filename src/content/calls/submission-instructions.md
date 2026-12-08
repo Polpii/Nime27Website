@@ -2,7 +2,7 @@
 
 How to prepare and upload a submission, in one place, for every track.
 
-This page will be published before the submission system opens on 4 December 2026. It covers the parts that are the same whichever track you submit to: making an account on the submission system, the templates, how to anonymise a submission, how to upload supplementary media, and how to change a submission before the deadline.
+This page will be published before the submission system opens on 21 December 2026. It covers the parts that are the same whichever track you submit to: making an account on the submission system, the templates, how to anonymise a submission, how to upload supplementary media, and how to change a submission before the deadline.
 
 Until then, the requirements specific to each track are in its own call:
 

@@ -69,7 +69,7 @@ export const conference = {
  * change here.
  */
 export const links: {
-  /** The CMT submission site. Opens 4 December 2026 for the peer reviewed tracks. */
+  /** The CMT submission site. Opens 21 December 2026 for the peer reviewed tracks. */
   submissions: string | null;
   /** The reviewer sign-up form. Needed well before the review period starts. */
   reviewerSignUp: string | null;
