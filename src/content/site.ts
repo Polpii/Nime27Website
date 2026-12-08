@@ -179,9 +179,10 @@ export type Track = {
 /**
  * When the calls not yet published are expected. Xiao Xiao asked on
  * 6 November for the three peer reviewed calls to go live first and for the
- * site to say the others follow later in the month.
+ * site to say the others follow later. November passed without them, so on
+ * 8 December the wording moved from November to December.
  */
-export const pendingCallsDue = "later in November 2026";
+export const pendingCallsDue = "later in December 2026";
 
 /**
  * The seven calls, in the organisers' own words. Note the grouping: three

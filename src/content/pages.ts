@@ -327,7 +327,7 @@ export const pages: Record<string, PageContent> = {
       "- [Workshops](/call/workshops)",
       "- [Doctoral Consortium](/call/doctoral-consortium)",
       "## Deadlines",
-      "The two deadlines and everything that hangs off them are on the [call overview](/call) and in [key dates](/programme).",
+      "The two deadlines and everything that hangs off them are on the [call overview](/call) and in [key dates](/call/key-dates).",
       "## Contact",
       "[general-chairs@nime2027.org](mailto:general-chairs@nime2027.org)",
     ],

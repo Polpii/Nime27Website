@@ -35,7 +35,7 @@ become sub-headings, anything deeper is flattened to `###`), paragraphs that
 soft-wrap across lines, bullet and numbered lists, blockquotes, horizontal
 rules, pipe tables, `**bold**`, `*italic*`, `` `code` `` and
 `[links](https://example.com)`. Internal links start with a slash, like
-`[key dates](/programme)`.
+`[key dates](/call/key-dates)`.
 
 What is not: images, nested lists (they are flattened to one level), and HTML.
 

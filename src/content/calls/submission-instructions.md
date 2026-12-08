@@ -16,7 +16,7 @@ Until then, the requirements specific to each track are in its own call:
 
 ## Deadlines
 
-The two deadlines and everything that hangs off them are on the [call overview](/call) and in [key dates](/programme).
+The two deadlines and everything that hangs off them are on the [call overview](/call) and in [key dates](/call/key-dates).
 
 ## Contact
 
