@@ -11,6 +11,8 @@ Welcome to NIME 2027. We are excited to invite you to NIME in Paris. To all thre
 
 We hope to combine this tradition with the vibrant music scene and culture of Paris and look forward to spending time in Paris with all of you.
 
+[photo]
+
 I would like to spend a minute on some changes that we are making from previous years. We are introducing a new track and new submission options for many tracks. We are also explicitly separating Music & Performance and Art & Installations for logistical reasons. All changes are intended to provide NIME practitioners and researchers with more options on how to share their work at NIME and ease the work of the organizing committee.
 
 # Artifacts & Ideas

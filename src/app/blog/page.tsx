@@ -34,7 +34,7 @@ export default function BlogPage() {
                     {post.title}
                   </Link>
                 </h2>
-                {post.body[0] && !post.body[0].startsWith("#") && (
+                {post.body[0] && !post.body[0].startsWith("#") && post.body[0] !== "[photo]" && (
                   <p className="mt-4 line-clamp-3 text-[17px] leading-[1.75] text-brume">
                     {/* The first paragraph, stripped of its markup, as a teaser. */}
                     {post.body[0].replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[*_`]/g, "")}

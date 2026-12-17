@@ -141,7 +141,11 @@ export function PostEditor({
       </div>
 
       <fieldset className="space-y-4 border-t border-white/10 pt-8">
-        <legend className={label}>Photo, shown at the top (optional)</legend>
+        <legend className={label}>Photo (optional)</legend>
+        <p className="text-[13px] leading-relaxed text-brume">
+          It goes after the first paragraph. To put it somewhere else, write{" "}
+          <code>[photo]</code> on its own line in the post, where you want it.
+        </p>
         {currentImage && !photo && (
           <div className="flex flex-wrap items-end gap-5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
