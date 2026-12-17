@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    serverActions: {
+      // A blog photo is shrunk in the browser to well under 1 MB before it is
+      // sent, but the default 1 MB limit leaves no room for the post around
+      // it. Vercel caps a request at 4.5 MB, so this stays under that.
+      bodySizeLimit: "4mb",
+    },
+  },
   async redirects() {
     return [
       // Every call the chairs wrote points at nime2027.org/submissions/ for

@@ -125,6 +125,7 @@ export const nav: NavItem[] = [
       { label: "Accessibility FAQ", href: "/visit/accessibility" },
     ],
   },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 

@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { fieldsPages } from "@/content/editable";
 import { pages } from "@/content/pages";
-import { currentEditor, studioBranch, studioConfigured } from "@/lib/studio";
+import { BLOG_DIR } from "@/content/blog";
+import { currentEditor, listFolder, studioBranch, studioConfigured } from "@/lib/studio";
 import { signOut } from "./actions";
 import { SignInForm } from "./sign-in-form";
 
@@ -64,6 +65,7 @@ export default async function StudioHome() {
     (key) => !known.has(key),
   );
   const all = rest.length > 0 ? [...groups, { heading: "Other", keys: rest }] : groups;
+  const blog = await listFolder(BLOG_DIR);
 
   return (
     <main className="mx-auto w-full max-w-5xl px-5 py-20 lg:px-8">
@@ -94,6 +96,48 @@ export default async function StudioHome() {
       </p>
 
       <div className="mt-14 space-y-12">
+        {/* First, because it is the one part of the studio the general chairs
+            add to rather than correct. */}
+        <section>
+          <h2 className="border-b border-white/10 pb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-neon-teal">
+            Blog
+          </h2>
+          <ul className="mt-5 grid gap-x-10 gap-y-4 sm:grid-cols-2">
+            <li>
+              <Link
+                href="/studio/blog/new"
+                className="group flex items-baseline justify-between gap-4 border-b border-white/[0.07] pb-3"
+              >
+                <span className="font-display text-lg text-neon-teal group-hover:text-neon-or">
+                  + Write a new post
+                </span>
+              </Link>
+            </li>
+            {blog.ok ? (
+              blog.names
+                .filter((name) => name.endsWith(".md"))
+                .map((name) => name.replace(/\.md$/, ""))
+                .map((slug) => (
+                  <li key={slug}>
+                    <Link
+                      href={`/studio/blog/${slug}`}
+                      className="group flex items-baseline justify-between gap-4 border-b border-white/[0.07] pb-3"
+                    >
+                      <span className="font-display text-lg text-craie group-hover:text-neon-teal">
+                        {slug.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase())}
+                      </span>
+                      <span className="shrink-0 text-[12px] text-brume">/blog/{slug}</span>
+                    </Link>
+                  </li>
+                ))
+            ) : (
+              <li className="text-[14px] text-neon-or">
+                The posts could not be listed just now ({blog.detail}).
+              </li>
+            )}
+          </ul>
+        </section>
+
         {all.map((group) => (
           <section key={group.heading}>
             <h2 className="border-b border-white/10 pb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-neon-teal">

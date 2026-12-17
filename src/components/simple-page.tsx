@@ -105,7 +105,7 @@ function splitRow(line: string): string[] {
 }
 
 /** Groups the flat `body` lines into headings, paragraphs, lists and tables. */
-function render(body: string[]): ReactNode[] {
+export function render(body: string[]): ReactNode[] {
   const out: ReactNode[] = [];
   let bullets: string[] = [];
   let ordered: string[] = [];
@@ -286,7 +286,11 @@ export function SimplePage({
 }) {
   return (
     <>
-      <PageHero eyebrow={page.eyebrow} title={page.title} intro={page.intro} />
+      <PageHero
+        eyebrow={page.eyebrow}
+        title={page.title}
+        intro={page.intro ? inline(page.intro, "intro") : undefined}
+      />
       {banner && (
         <Container className="pt-10 lg:pt-14">
           <div className="border-y border-white/10 py-8 lg:py-10">{banner}</div>

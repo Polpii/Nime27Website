@@ -22,7 +22,7 @@ export function PageHero({
 }: {
   eyebrow?: string;
   title: string;
-  intro?: string;
+  intro?: ReactNode;
 }) {
   return (
     <div className="relative border-b border-white/10 bg-nuit-3">

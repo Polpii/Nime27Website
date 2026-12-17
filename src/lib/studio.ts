@@ -183,7 +183,7 @@ export async function readPage(path: string): Promise<ReadResult> {
 }
 
 export type SaveResult =
-  | { ok: true; commit: string }
+  | { ok: true; commit: string; sha: string }
   | { ok: false; reason: "conflict" | "failed"; detail?: string };
 
 export async function writePage(
@@ -192,6 +192,25 @@ export async function writePage(
   editor: string,
   sha: string,
   what: string,
+): Promise<SaveResult> {
+  return writeFile(
+    path,
+    Buffer.from(text, "utf8").toString("base64"),
+    `${what}: text edited by ${editor}\n\nEdited in the studio.`,
+    sha,
+  );
+}
+
+/**
+ * Writes any file, text or binary, given as base64. Without a sha it creates
+ * the file, and GitHub refuses if one is already there, which is what stops
+ * a new blog post from silently replacing an old one with the same title.
+ */
+export async function writeFile(
+  path: string,
+  base64: string,
+  message: string,
+  sha?: string,
 ): Promise<SaveResult> {
   const url = `https://api.github.com/repos/${REPO}/contents/${path}`;
 
@@ -202,9 +221,9 @@ export async function writePage(
       headers: { ...ghHeaders(), "Content-Type": "application/json" },
       cache: "no-store",
       body: JSON.stringify({
-        message: `${what}: text edited by ${editor}\n\nEdited in the studio.`,
-        content: Buffer.from(text, "utf8").toString("base64"),
-        sha,
+        message,
+        content: base64,
+        ...(sha ? { sha } : {}),
         branch: BRANCH,
       }),
     });
@@ -224,8 +243,28 @@ export async function writePage(
   if (!res.ok) {
     return { ok: false, reason: "failed", detail: `GitHub said ${res.status}` };
   }
-  const json = (await res.json()) as { commit?: { sha?: string } };
-  return { ok: true, commit: json.commit?.sha?.slice(0, 7) ?? "" };
+  const json = (await res.json()) as { commit?: { sha?: string }; content?: { sha?: string } };
+  return { ok: true, commit: json.commit?.sha?.slice(0, 7) ?? "", sha: json.content?.sha ?? "" };
 }
 
 export const studioBranch = BRANCH;
+
+/**
+ * The names of the files in one folder of the branch, for the blog list.
+ * Read from GitHub for the same reason as readPage: a post saved a minute
+ * ago must be listed even before the site has rebuilt.
+ */
+export async function listFolder(
+  path: string,
+): Promise<{ ok: true; names: string[] } | { ok: false; detail: string }> {
+  const url = `https://api.github.com/repos/${REPO}/contents/${path}?ref=${encodeURIComponent(BRANCH)}`;
+  try {
+    const res = await fetch(url, { headers: ghHeaders(), cache: "no-store" });
+    if (res.status === 404) return { ok: true, names: [] };
+    if (!res.ok) return { ok: false, detail: `GitHub answered ${res.status}` };
+    const json = (await res.json()) as { name: string; type: string }[];
+    return { ok: true, names: json.filter((e) => e.type === "file").map((e) => e.name) };
+  } catch (error) {
+    return { ok: false, detail: error instanceof Error ? error.message : "the request failed" };
+  }
+}
