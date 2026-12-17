@@ -127,6 +127,12 @@
       "affiliation": ""
     },
     {
+      "group": "Workshops",
+      "email": "workshops@nime2027.org",
+      "name": "Lancelot Blanchard",
+      "affiliation": "MIT Media Lab"
+    },
+    {
       "group": "Doctoral Consortium",
       "email": "student-consortium@nime2027.org",
       "name": "Martin Kaltenbrunner",
@@ -196,7 +202,7 @@
   "openPlaces": [
     {
       "group": "Workshops",
-      "places": "2"
+      "places": "1"
     },
     {
       "group": "Accessibility & Family",
