@@ -21,7 +21,7 @@ export type PageContent = {
 export const pages: Record<string, PageContent> = {
   papers: {
     slug: "call/papers",
-    title: "Call for Papers & Research",
+    title: "Call for Papers",
     eyebrow: "Call",
     intro:
       "Original research on the scientific and artistic use of new interfaces for musical expression.",

@@ -93,7 +93,7 @@ export const nav: NavItem[] = [
     children: [
       { label: "Overview", href: "/call" },
       { label: "Key dates", href: "/call/key-dates" },
-      { label: "Papers & Research", href: "/call/papers" },
+      { label: "Papers", href: "/call/papers" },
       { label: "Music & Performance", href: "/call/music" },
       { label: "Art & Installations", href: "/call/installations" },
       { label: "alt.nime", href: "/call/alt-nime" },
@@ -193,7 +193,7 @@ export const pendingCallsDue = "later in December 2026";
  */
 export const tracks: Track[] = [
   {
-    title: "Papers & Research",
+    title: "Papers",
     href: "/call/papers",
     group: "peer-reviewed",
     published: true,

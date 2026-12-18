@@ -1,5 +1,5 @@
 
-# Call for Papers & Research
+# Call for Papers
 
 Research, such as a study of musical gestures, a new instrument design, or a reflection on performance practice.
 

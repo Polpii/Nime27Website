@@ -6,7 +6,7 @@ This page will be published before the submission system opens on 21 December 20
 
 Until then, the requirements specific to each track are in its own call:
 
-- [Papers & Research](/call/papers)
+- [Papers](/call/papers)
 - [Music & Performance](/call/music)
 - [Art & Installations](/call/installations)
 - [alt.nime](/call/alt-nime)
