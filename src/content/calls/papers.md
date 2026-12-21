@@ -59,7 +59,7 @@ We invite original research on any aspect of new interfaces for musical expressi
 
 Full papers must be between 2,000 and 6,000 words in length. The count covers the main text, including section headings, figure and table captions, and footnotes. It excludes the title, abstract, references, acknowledgments, the ethics statement, and any AI use statement. The length and scope of submissions should be commensurate with the nature of their contribution. Contributions whose primary value lies in sharing an artifact, practical knowledge, or an idea through demonstration or discussion, rather than presenting a research contribution in paper form, may be better suited to the Artifacts & Ideas track.
 
-Papers must be written in English. Include an ethics statement before the references. Submit an anonymised two-column PDF using the [NIME paper template](https://github.com/NIME-conference/NIME-template). Follow the general [submission instructions](/call/submission-instructions) in preparing your submission. You may upload a separate anonymised supplement in CMT.
+Papers must be written in English. Include an ethics statement before the references. Submit an anonymised two-column PDF using the NIME paper template ([download templates .zip](https://github.com/NIME-conference/NIME-template/archive/0e28ad47224740596fa0ee3ebbca7461ead3e9ce.zip)). Follow the general [submission instructions](/call/submission-instructions) in preparing your submission. You may upload a separate anonymised supplement in CMT.
 
 ## Review and Selection
 
