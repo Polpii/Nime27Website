@@ -133,6 +133,12 @@
       "affiliation": "MIT Media Lab"
     },
     {
+      "group": "Workshops",
+      "email": "workshops@nime2027.org",
+      "name": "Frédéric Colledani",
+      "affiliation": ""
+    },
+    {
       "group": "Doctoral Consortium",
       "email": "student-consortium@nime2027.org",
       "name": "Martin Kaltenbrunner",
@@ -197,13 +203,27 @@
       "email": "",
       "name": "Florent Berthaut",
       "affiliation": "Université de Lille"
+    },
+    {
+      "group": "CMT",
+      "email": "",
+      "name": "Christian Frisson",
+      "affiliation": ""
+    },
+    {
+      "group": "Social media",
+      "email": "",
+      "name": "Kratika Jain",
+      "affiliation": ""
+    },
+    {
+      "group": "Social media",
+      "email": "",
+      "name": "Ria Rajan",
+      "affiliation": ""
     }
   ],
   "openPlaces": [
-    {
-      "group": "Workshops",
-      "places": "1"
-    },
     {
       "group": "Accessibility & Family",
       "places": "1"
