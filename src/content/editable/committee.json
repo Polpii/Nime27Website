@@ -82,13 +82,13 @@
       "group": "alt.nime",
       "email": "alt.nime@nime2027.org",
       "name": "Théo Jourdan",
-      "affiliation": "IRCAM"
+      "affiliation": "LISN, Université Paris-Saclay"
     },
     {
       "group": "alt.nime",
       "email": "alt.nime@nime2027.org",
       "name": "Emilien Ghomi",
-      "affiliation": ""
+      "affiliation": "École Polytechnique"
     },
     {
       "group": "Concert",
@@ -106,25 +106,25 @@
       "group": "Artifacts & Ideas",
       "email": "artifacts@nime2027.org",
       "name": "Nicolò Merendino",
-      "affiliation": ""
+      "affiliation": "HKUST (Guangzhou)"
     },
     {
       "group": "Artifacts & Ideas",
       "email": "artifacts@nime2027.org",
       "name": "Kazuhiro Jo",
-      "affiliation": ""
+      "affiliation": "Kyushu University"
     },
     {
       "group": "Artifacts & Ideas",
       "email": "artifacts@nime2027.org",
       "name": "Astrid Bin",
-      "affiliation": ""
+      "affiliation": "Universität der Künste Berlin"
     },
     {
       "group": "Workshops",
       "email": "workshops@nime2027.org",
       "name": "Lea Schirp",
-      "affiliation": ""
+      "affiliation": "RWTH Aachen University"
     },
     {
       "group": "Workshops",
@@ -136,7 +136,7 @@
       "group": "Workshops",
       "email": "workshops@nime2027.org",
       "name": "Frédéric Colledani",
-      "affiliation": ""
+      "affiliation": "CEA"
     },
     {
       "group": "Doctoral Consortium",
@@ -154,7 +154,25 @@
       "group": "Doctoral Consortium",
       "email": "student-consortium@nime2027.org",
       "name": "Sile O'Modhrain",
-      "affiliation": ""
+      "affiliation": "University of Michigan"
+    },
+    {
+      "group": "Proceedings",
+      "email": "",
+      "name": "Matthew Hamilton",
+      "affiliation": "Queen Margaret University"
+    },
+    {
+      "group": "Proceedings",
+      "email": "",
+      "name": "Claudio Panariello",
+      "affiliation": "Université de Lille"
+    },
+    {
+      "group": "Proceedings",
+      "email": "",
+      "name": "Vincenzo Madaghiele",
+      "affiliation": "University of Oslo"
     },
     {
       "group": "Awards",
@@ -208,19 +226,19 @@
       "group": "CMT",
       "email": "",
       "name": "Christian Frisson",
-      "affiliation": ""
+      "affiliation": "University of Calgary"
     },
     {
       "group": "Social media",
       "email": "",
       "name": "Kratika Jain",
-      "affiliation": ""
+      "affiliation": "IIT Madras"
     },
     {
       "group": "Social media",
       "email": "",
       "name": "Ria Rajan",
-      "affiliation": ""
+      "affiliation": "Stony Brook University"
     }
   ],
   "openPlaces": [
@@ -230,7 +248,6 @@
     }
   ],
   "vacantRoles": [
-    "Proceedings",
     "Registration",
     "Student Volunteers",
     "Local and venue chairs",
